@@ -1,0 +1,137 @@
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+body {
+	color: #000000;
+	background-image: url(Images/Web%20Background%202.webp);
+	background: center background-repeat repeat-y;
+	background-size: 70%;
+	background-color: rgb(234, 222, 180);
+
+	margin: 0;
+}
+header {
+	background-color: #3c0053;
+	font-size: 1.8rem;
+	text-align: center;
+}
+
+aside,
+section {
+	display: inline-block;
+	vertical-align: top;
+	border: 1px dotted;
+	word-wrap: break-word;
+}
+
+#wrapper {
+	text-align: center;
+}
+
+nav ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+nav li {
+	display: inline-block;
+}
+
+.aside-1 {
+	display: flex;
+}
+
+.buttontop {
+	color: rgb(0, 0, 0);
+}
+
+span.center {
+	display: inline-block;
+	width: 279px;
+	height: 400px;
+	padding: 2px;
+	margin: 2.2px;
+	border: 4px solid #468efff5;
+	background-color: #56d8ca;
+}
+
+span.asideleft {
+	display: inline-block;
+	width: 581px;
+	height: 272px;
+	padding: 5px;
+	margin: 2.2px;
+	border: 5px solid #468efff5;
+	background-color: #56d8ca;
+}
+
+main {
+	max-width: 700px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.site-title {
+	font-family: grand;
+	color: #ffffff;
+}
+
+p {
+	color: #ffffff;
+}
+
+.outro {
+	color: #abc0cb;
+}
+
+figcaption p {
+	color: #ffffff;
+	font-size: 25px;
+	font-family: homevideo;
+}
+
+aside {
+	color: #ffffff;
+	max-width: 100px;
+	display: block;
+	float: left;
+	margin: auto;
+	font-size: 1.4rem;
+	font-family: typewriter;
+	word-wrap: break-word;
+}
+
+@font-face {
+	font-family: grand;
+	src: url(./customfonts/GRANDGALAXY.otf);
+}
+
+@font-face {
+	font-family: homevideo;
+	src: url(./customfonts/homevideo.regular.otf);
+}
+
+@font-face {
+	font-family: typewriter;
+	src: url(./customfonts/cmu.typewritertextregular.ttf);
+}
+
+h1 {
+	font-family: grand;
+	align-content: center;
+}
+
+h2 {
+	font-family: typewriter;
+}
+
+#images {
+	background-color: #297ca8;
+}
+
+footer {
+	text-align: center;
+}
