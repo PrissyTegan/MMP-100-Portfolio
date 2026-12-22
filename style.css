@@ -106,12 +106,12 @@ aside {
 
 @font-face {
 	font-family: grand;
-	src: url(customfonts/GRANDGALAXY.otf);
+	src: url(customfonts/GRANDGALAXY.woff2);
 }
 
 @font-face {
 	font-family: homevideo;
-	src: url(customfonts/homevideo.regular.otf);
+	src: url(customfonts/homevideo.regular.woff);
 }
 
 @font-face {
