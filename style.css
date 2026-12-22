@@ -106,17 +106,17 @@ aside {
 
 @font-face {
 	font-family: grand;
-	src: url("/customfonts/GRANDGALAXY.otf");
+	src: url("customfonts/GRANDGALAXY.otf");
 }
 
 @font-face {
 	font-family: homevideo;
-	src: url("/customfonts/homevideo.regular.otf");
+	src: url("customfonts/homevideo.regular.otf");
 }
 
 @font-face {
 	font-family: typewriter;
-	src: url("/customfonts/cmu.typewritertextregular.ttf");
+	src: url("customfonts/cmu.typewritertextregular.ttf");
 }
 
 h1 {
